@@ -36,3 +36,5 @@ Fedorarch will be getting its own settings menu, which does look like windows se
 You can now receive updates from fedorarch so you don't have to reinstall after every update.
 
 Thangya! Update is in testing now.
+
+---
