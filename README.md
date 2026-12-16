@@ -1,6 +1,10 @@
 
 # Fedorarch 0.1.0
 
+| Version | Released? |
+| ------- | ------------------ |
+| 0.1.0   | ✅ |
+
 Fedorarch is a independent? No no, uh what is it??? YES YES YES ITS BASED ON ARCH AND FEDORA!
 
 Fedorarch is a Linux distribution powered by Arch Linux & fedora. It uses Arches power, and Fedora's rolling release model, so its basically Arch Linux, but stable!
@@ -9,6 +13,11 @@ Fedorarch is only in Pre-Alpha. so it has barely been tested. This is, after all
 
 
 # Fedorarch 1.1.0
+
+| Version | Released? |
+| ------- | ------------------ |
+| 1.1.0  | In testing |
+
 
 Hi guys, 
 
